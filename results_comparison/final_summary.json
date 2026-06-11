@@ -1,0 +1,30 @@
+{
+  "best_lstm_skenario": "Skenario 1",
+  "best_lstm_accuracy": 0.6269,
+  "best_lstm_f1": 0.625,
+  "best_bilstm_skenario": "Skenario 2",
+  "best_bilstm_accuracy": 0.6645,
+  "best_bilstm_f1": 0.6626,
+  "overall_winner_by_f1": "BiLSTM",
+  "bilstm_wins_count": 3,
+  "lstm_wins_count": 1,
+  "ties_count": 0,
+  "effect_size_summary": {
+    "accuracy": {
+      "cohen_d": 1.8579,
+      "interpretation": "Large"
+    },
+    "precision": {
+      "cohen_d": 1.3361,
+      "interpretation": "Large"
+    },
+    "recall": {
+      "cohen_d": 1.8579,
+      "interpretation": "Large"
+    },
+    "f1_score": {
+      "cohen_d": 1.3209,
+      "interpretation": "Large"
+    }
+  }
+}

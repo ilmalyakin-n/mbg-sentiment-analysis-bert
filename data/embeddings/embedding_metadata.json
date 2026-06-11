@@ -1,0 +1,16 @@
+{
+  "MODEL_NAME": "w11wo/indonesian-roberta-base-sentiment-classifier",
+  "VOCAB_SIZE": 7000,
+  "MAX_LENGTH": 60,
+  "CLASS_LABELS": [
+    "NEGATIVE",
+    "NEUTRAL",
+    "POSITIVE"
+  ],
+  "CLASS_WEIGHT": {
+    "0": 0.7096268422703041,
+    "1": 1.1605128205128206,
+    "2": 1.3715151515151516
+  },
+  "LOW_CONF_COUNT": 207
+}

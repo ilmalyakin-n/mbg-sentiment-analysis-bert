@@ -1,0 +1,62 @@
+{
+  "accuracy": {
+    "t_statistic": -3.7159,
+    "p_value_ttest": 0.0339,
+    "significant_ttest": true,
+    "w_statistic": 0.0,
+    "p_value_wilcoxon": 0.125,
+    "significant_wilcoxon": false,
+    "cohen_d": 1.8579,
+    "effect_size_interp": "Large",
+    "mean_lstm": 0.6104,
+    "mean_bilstm": 0.6523,
+    "mean_difference": 0.042,
+    "n_bilstm_better": 4,
+    "consistent_direction": "Ya"
+  },
+  "precision": {
+    "t_statistic": -2.6723,
+    "p_value_ttest": 0.0755,
+    "significant_ttest": false,
+    "w_statistic": 1.0,
+    "p_value_wilcoxon": 0.25,
+    "significant_wilcoxon": false,
+    "cohen_d": 1.3361,
+    "effect_size_interp": "Large",
+    "mean_lstm": 0.598,
+    "mean_bilstm": 0.6492,
+    "mean_difference": 0.0512,
+    "n_bilstm_better": 3,
+    "consistent_direction": "Tidak"
+  },
+  "recall": {
+    "t_statistic": -3.7159,
+    "p_value_ttest": 0.0339,
+    "significant_ttest": true,
+    "w_statistic": 0.0,
+    "p_value_wilcoxon": 0.125,
+    "significant_wilcoxon": false,
+    "cohen_d": 1.8579,
+    "effect_size_interp": "Large",
+    "mean_lstm": 0.6104,
+    "mean_bilstm": 0.6523,
+    "mean_difference": 0.042,
+    "n_bilstm_better": 4,
+    "consistent_direction": "Ya"
+  },
+  "f1_score": {
+    "t_statistic": -2.6418,
+    "p_value_ttest": 0.0775,
+    "significant_ttest": false,
+    "w_statistic": 1.0,
+    "p_value_wilcoxon": 0.25,
+    "significant_wilcoxon": false,
+    "cohen_d": 1.3209,
+    "effect_size_interp": "Large",
+    "mean_lstm": 0.5824,
+    "mean_bilstm": 0.6413,
+    "mean_difference": 0.0588,
+    "n_bilstm_better": 3,
+    "consistent_direction": "Tidak"
+  }
+}
